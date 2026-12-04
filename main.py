@@ -48,6 +48,15 @@ def search_student():
     print("Student not found!")
 
 
+def calculate_average_gpa():
+    """Студенттердің орташа GPA көрсеткішін есептейді."""
+    if not students:
+        print("No students available!")
+        return
+    average = sum(s.gpa for s in students) / len(students)
+    print(f"Average GPA: {average:.2f}")
+
+
 def menu():
     """Бағдарлама мәзірі."""
     while True:
@@ -55,6 +64,7 @@ def menu():
         print("1. Add student")
         print("2. Show students")
         print("3. Search student")
+        print("4. Calculate average GPA")
         print("0. Exit")
         choice = input("Choose option: ").strip()
 
@@ -64,6 +74,8 @@ def menu():
             show_students()
         elif choice == "3":
             search_student()
+        elif choice == "4":
+            calculate_average_gpa()
         elif choice == "0":
             print("Program finished.")
             break

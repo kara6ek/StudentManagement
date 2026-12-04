@@ -60,6 +60,11 @@ def calculate_average_gpa():
     print(f"Average GPA: {average:.2f}")
 
 
+def count_students():
+    """Студенттердің жалпы санын көрсетеді."""
+    print(f"Total students: {len(students)}")
+
+
 def menu():
     """Бағдарлама мәзірі."""
     while True:
@@ -68,6 +73,7 @@ def menu():
         print("2. Show students")
         print("3. Search student")
         print("4. Calculate average GPA")
+        print("5. Count students")
         print("0. Exit")
         choice = input("Choose option: ").strip()
 
@@ -79,6 +85,8 @@ def menu():
             search_student()
         elif choice == "4":
             calculate_average_gpa()
+        elif choice == "5":
+            count_students()
         elif choice == "0":
             print("Program finished.")
             break

@@ -60,7 +60,7 @@ def calculate_average_gpa():
 def menu():
     """Бағдарлама мәзірі."""
     while True:
-        print("\n===== STUDNET MANAGMENT SYSTEM =====")
+        print("\n===== STUDENT MANAGEMENT SYSTEM =====")
         print("1. Add student")
         print("2. Show students")
         print("3. Search student")

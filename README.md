@@ -1,4 +1,4 @@
-Student Management System - Version 1
+Student Management System - Main Version
 
 Студенттер туралы ақпаратты сақтауға, жаңа студент қосуға, тізімді көрсетуге
 және студентті ID бойынша іздеуге арналған консольдық Python бағдарламасы.
